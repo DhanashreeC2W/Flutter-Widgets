@@ -33,14 +33,18 @@ class _Widget1Screen extends State {
               log("in seState");
             });
           },
-          child: AnimatedDefaultTextStyle(
-            textWidthBasis: TextWidthBasis.longestLine,
-            style: TextStyle(
-              fontSize: isBig ? 50 : 20,
-              color: isBig ? Colors.amber : Colors.brown,
+          child: Padding(
+            padding: const EdgeInsets.all(10.0),
+            child: AnimatedDefaultTextStyle(
+              
+              textWidthBasis: TextWidthBasis.longestLine,
+              style: TextStyle(
+                fontSize: isBig ? 50 : 20,
+                color: isBig ? Colors.amber : Colors.brown,
+              ),
+              duration: const Duration(seconds: 1),
+              child: const Text("Tap Me!"),
             ),
-            duration: const Duration(seconds: 1),
-            child: const Text("Tap Me!"),
           ),
         ),
       ),
